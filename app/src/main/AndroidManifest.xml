@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+
+        android:theme="@style/Theme.PIZZERIACANONPRIME10BARCITO">
+
+        <!-- Activity principal -->
+        <activity
+            android:name=".activities.HomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Otras pantallas -->
+        <activity android:name=".activities.ProductosActivity" />
+        <activity android:name=".activities.PedidosActivity" />
+        <activity android:name=".activities.PagoActivity" />
+        <activity android:name=".activities.TransferenciaActivity" />
+        <activity android:name=".activities.CrearProductoActivity"/>
+        <activity android:name=".activities.CrearPedidoActivity"/>
+
+    </application>
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+</manifest>
